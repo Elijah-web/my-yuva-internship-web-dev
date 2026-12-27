@@ -1,0 +1,92 @@
+/* Colour scheme: navy, orange and light grey */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f4f6f8;
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+header {
+  background: #14304f;
+  color: white;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+nav a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+}
+
+nav a:hover { color: #ff9f43; text-decoration: underline; }
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+h2 { color: #14304f; margin-top: 0; }
+
+#about img { border-radius: 50%; }
+
+/* Project cards side by side */
+.cards { display: flex; gap: 16px; }
+
+article {
+  flex: 1;
+  border: 1px solid #d9dee4;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+article img { width: 100%; height: auto; }
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  border: 1px solid #c3cbd4;
+  border-radius: 6px;
+}
+
+button {
+  background: #e8710a;
+  color: white;
+  font: inherit;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 28px;
+  cursor: pointer;
+}
+
+button:hover { background: #14304f; }
+
+footer { text-align: center; padding: 16px; }
+
+/* Phones: cards one below the other */
+@media (max-width: 600px) {
+  .cards { flex-direction: column; }
+}
+
+/* Week 3: dark mode, error message and back to top button */
+body.dark { background: #121821; color: #e6e9ee; }
+body.dark section { background: #1d2633; }
+body.dark h2 { color: #ff9f43; }
+#formMsg { font-weight: 600; }
+#formMsg.error { color: #d32f2f; }
+#formMsg.success { color: #2e7d32; }
+#topBtn { position: fixed; right: 20px; bottom: 20px; }
+#topBtn[hidden] { display: none; }

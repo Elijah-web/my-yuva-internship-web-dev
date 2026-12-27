@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elijah Osaigbovo | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <button id="themeBtn" type="button">Dark mode</button>
+    <h1>Elijah Osaigbovo</h1>
+    <p>Mechanical Engineering Student, FUTA</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><rect width='100%' height='100%' fill='gray'/></svg>"
+           alt="Placeholder for a photo of Elijah Osaigbovo">
+      <p>I am a 400-level Mechanical Engineering student at the Federal
+         University of Technology, Akure. I am interested in applying
+         artificial intelligence to aerospace technology.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML (currently learning)</li>
+        <li>Mechanical engineering fundamentals</li>
+        <li>Interest in AI for aerospace</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+      <article>
+        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='100'><rect width='100%' height='100%' fill='gray'/></svg>"
+             alt="Placeholder for the portfolio website project">
+        <h3>Portfolio Website</h3>
+        <p>A multi-section page built with HTML.</p>
+      </article>
+      <article>
+        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='100'><rect width='100%' height='100%' fill='gray'/></svg>"
+             alt="Placeholder for the engine health project">
+        <h3>Engine Health Prediction (Idea)</h3>
+        <p>A concept for using AI to spot engine faults early.</p>
+      </article>
+      <article>
+        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='100'><rect width='100%' height='100%' fill='gray'/></svg>"
+             alt="Placeholder for the drone design project">
+        <h3>Drone Design Study (Idea)</h3>
+        <p>A concept study of a small drone frame.</p>
+      </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contactForm" action="#" method="post" novalidate>
+        <label for="name">Name</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" rows="4" required></textarea><br><br>
+        <p id="formMsg" role="alert"></p>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Elijah Osaigbovo</p>
+  </footer>
+  <button id="topBtn" type="button" hidden>Back to top</button>
+  <script src="script.js"></script>
+</body>
+</html>
